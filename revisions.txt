@@ -1,2 +1,6 @@
 1.0.1: Adopt semantic versioning for firmware release metadata and welcome messages.
 1.0.2: Send serial status messages with CRLF and allow CureControl to request the firmware version.
+1.0.3: The LS-CURE board can now be restarted directly from CureControl.
+1.0.4: Require a gate on raising 'UNDER_TEMP' so opening the door or loading a cold part is not reported as a fault.
+1.0.5: Improve debounce of thermocouple fault so that a single glitch does not raise false alarm.
+1.1.0: Preserve averaged temperatures across unit changes, report command-validation errors before their echoes without retaining machine errors, discard invalid commands without retaining machine errors, preserve previous settings after rejected commands, and limit cure-time minute and second components to 0–59.
