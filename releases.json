@@ -6,5 +6,9 @@
   {
     "version": "1.0.2",
     "firmwareAssetUrl": "https://github.com/langmuirsystems/ls-cure-public/releases/download/v1.0.2/ls-cure-v1.0.2.bin"
+  },
+  {
+    "version": "1.1.0",
+    "firmwareAssetUrl": "https://github.com/langmuirsystems/ls-cure-public/releases/download/v1.1.0/ls-cure-v1.1.0.bin"
   }
 ]
